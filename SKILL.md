@@ -4,7 +4,7 @@ description: 'Compress observations, jokes, or commentary into the shortest poss
 license: MIT
 metadata:
   author: sethmblack
-  version: 1.0.4603
+  version: 1.0.4604
 repository: https://github.com/sethmblack/paks-skills
 keywords:
 - absurdist
